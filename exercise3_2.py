@@ -1,13 +1,17 @@
+# Exercise 3.2 - Summer Temperature
+# AI usage: ChatGPT helped me understand conditional statements and temperature ranges.
 
+# Ask the user for the temperature.
 temperature = int(input("Give the temperature: "))
 
-if temperature <= 10:
+# Print the description based on the temperature.
+if 0 <= temperature <= 10:
     print("COLD")
-elif temperature <= 15:
+elif 11 <= temperature <= 15:
     print("CHILLY")
-elif temperature <= 20:
+elif 16 <= temperature <= 20:
     print("NORMAL TEMPERATURE")
-elif temperature <= 25:
+elif 21 <= temperature <= 25:
     print("WARM")
-else:
+elif 26 <= temperature <= 30:
     print("HOT")

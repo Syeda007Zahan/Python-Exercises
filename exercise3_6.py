@@ -1,16 +1,15 @@
+# Exercise 3.6 - Leap Year
+# AI usage: ChatGPT helped me understand the leap year conditions.
 
-year = int(input("Give year:\n"))
+# Ask the user to enter a year
+year = int(input("Enter the year: "))
 
-leap_year = False
-
+# Check whether the year is a leap year
 if year % 400 == 0:
-    leap_year = True
+    print("Leap year: YES")
 elif year % 100 == 0:
-    leap_year = False
+    print("Leap year: NO")
 elif year % 4 == 0:
-    leap_year = True
-
-if leap_year:
     print("Leap year: YES")
 else:
     print("Leap year: NO")

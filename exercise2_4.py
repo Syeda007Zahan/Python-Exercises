@@ -1,10 +1,14 @@
+# Exercise 2.4 - Fuel Consumption
+# AI usage: ChatGPT helped me understand the fuel consumption calculation.
 
-outside_km = int(input("Kilometers outside urban area: "))
-urban_km = int(input("Kilometers within urban area: "))
+# Ask for distances in kilometers.
+outside_km = int(input("Kilometers outside urban area:\n"))
+inside_km = int(input("Kilometers within urban area:\n"))
 
-outside_consumption = outside_km * 5.1 / 100
-urban_consumption = urban_km * 7.5 / 100
+# Calculate fuel consumption for each area.
+outside_fuel = outside_km * 5.1 / 100
+inside_fuel = inside_km * 7.5 / 100
 
-total_consumption = outside_consumption + urban_consumption
-
-print("Consumption:", round(total_consumption, 2), "l")
+# Calculate and display total fuel consumption.
+total_fuel = outside_fuel + inside_fuel
+print(f"Consumption: {total_fuel:.2f} l")

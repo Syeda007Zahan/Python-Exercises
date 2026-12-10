@@ -1,6 +1,11 @@
+# Exercise 3.5 - Exam Grade
+# AI usage: ChatGPT helped me understand the grading conditions
+# and structure the if-elif statements.
 
-points = int(input("Exam points:\n"))
+# Ask the user for exam points
+points = int(input("Exam points: "))
 
+# Check if the points are valid and determine the grade
 if points < 0 or points > 100:
     print("Invalid points value.")
 elif points <= 50:

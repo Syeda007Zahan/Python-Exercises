@@ -1,13 +1,17 @@
+# Exercise 3.3 - Weekly Wage
+# AI usage: ChatGPT helped me understand overtime wage calculations.
 
-workhours = int(input("How many workhours this week?\n"))
-hourly_wage = float(input("Your hourly salary?\n"))
+# Ask for weekly work hours and hourly wage.
+work_hours = int(input("How many workhours this week? "))
+hourly_wage = float(input("Your hourly salary? "))
 
-if workhours <= 40:
-    weekly_wage = workhours * hourly_wage
+# Calculate weekly wage, including overtime.
+if work_hours <= 40:
+    weekly_wage = work_hours * hourly_wage
 else:
-    normal_wage = 40 * hourly_wage
-    overtime_hours = workhours - 40
-    overtime_wage = overtime_hours * hourly_wage * 1.5
-    weekly_wage = normal_wage + overtime_wage
+    regular_wage = 40 * hourly_wage
+    overtime_wage = (work_hours - 40) * hourly_wage * 1.5
+    weekly_wage = regular_wage + overtime_wage
 
+# Print the total wage rounded to two decimals.
 print(f"Your weekly wage: {weekly_wage:.2f}€")

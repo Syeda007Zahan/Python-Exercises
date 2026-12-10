@@ -1,25 +1,32 @@
+# Exercise 3.7 - Shipment Cost Calculator
+# AI usage: ChatGPT helped me understand the postage calculation logic.
 
-shipment_type = input("Give type (L/P):\n").upper()
-weight = int(input("Give weight (grams):\n"))
+# Ask for shipment type and weight
+shipment_type = input("Letter or parcel (L/P): ").upper()
+weight = int(input("Weight in grams: "))
 
+# Calculate the postage cost
 if shipment_type == "L":
     cost = 0.50
 
-    if weight >= 200 and weight <= 500:
-        cost = cost + (weight // 100) * 0.04
-    elif weight > 500:
-        cost = cost + (weight // 100) * 0.07
+    if weight > 500:
+        cost += (weight // 100) * 0.07
 
-        mailbox = input("Does it fit the mailbox (Y/N):\n").upper()
-        if mailbox == "N":
-            cost = cost + 2
+        fits_mailbox = input("Does it fit in the mailbox (y/n)? ").lower()
+
+        if fits_mailbox == "n":
+            cost += 2.00
+
+    elif weight > 200:
+        cost += (weight // 100) * 0.04
 
 elif shipment_type == "P":
     cost = 2.00
 
-    if weight >= 200 and weight <= 500:
-        cost = cost + (weight // 100) * 0.08
-    elif weight > 500:
-        cost = cost + (weight // 100) * 0.14
+    if weight > 500:
+        cost += (weight // 100) * 0.14
+    elif weight > 200:
+        cost += (weight // 100) * 0.08
 
-print(f"Shipment cost: {cost:.2f} €")
+# Display the final cost
+print(f"Postage cost: {cost:.2f} €")

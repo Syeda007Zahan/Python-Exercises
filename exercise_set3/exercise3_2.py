@@ -1,4 +1,4 @@
-# Exercise 3.2 - Summer Temperature
+# Exercise 3.2 - Temperature
 # AI usage: ChatGPT helped me understand conditional statements and temperature ranges.
 
 # Ask the user for the temperature.

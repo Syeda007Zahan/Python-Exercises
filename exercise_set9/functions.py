@@ -95,3 +95,35 @@ def show_numbered_list(title, data):
     for number, person in enumerate(data, start=1):
         # Print the number and the participant's name.
         print(f"{number}. {person}")
+
+
+        # Exercise 9.5: Calculating the volumes of geometric objects
+
+        # AI USAGE DECLARATION:
+        # ChatGPT assisted me in understanding how to create and use functions
+        # for calculating the volumes of a box, a ball, and a pipe.
+        # AI explained the mathematical formulas and how to pass parameters
+        # into functions.
+        #
+        # I used AI to help me understand the difference between defining
+        # a function, calling a function, and returning a calculated result.
+        #
+        # I reviewed the code and tested the functions to understand
+        # how they work.
+
+import math
+
+        # Function 1: Calculate the volume of a box.
+def box_volume(length, width, height):
+            volume = length * width * height
+            return volume
+
+        # Function 2: Calculate the volume of a ball.
+def ball_volume(radius):
+            volume = (4 / 3) * math.pi * radius ** 3
+            return volume
+
+        # Function 3: Calculate the volume of a pipe.
+def pipe_volume(radius, length):
+            volume = math.pi * radius ** 2 * length
+            return volume

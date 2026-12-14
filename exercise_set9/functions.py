@@ -127,3 +127,34 @@ def ball_volume(radius):
 def pipe_volume(radius, length):
             volume = math.pi * radius ** 2 * length
             return volume
+
+
+# Exercise 9.6 - Lottery Numbers
+# ChatGPT helped me understand how to generate random numbers
+# and avoid duplicate numbers in a list.
+# I reviewed and tested the code.
+
+# Import the random module to generate random numbers.
+import random
+
+
+# Function to generate seven unique lottery numbers.
+def generate_lottery_numbers():
+
+    # Create an empty list to store the lottery numbers.
+    lotto_numbers = []
+
+    # Continue generating numbers until the list contains seven numbers.
+    while len(lotto_numbers) < 7:
+
+        # Generate a random number between 1 and 40.
+        number = random.randint(1, 40)
+
+        # Check if the number is not already in the list.
+        if number not in lotto_numbers:
+
+            # Add the number to the list if it is unique.
+            lotto_numbers.append(number)
+
+    # Return the completed list of lottery numbers.
+    return lotto_numbers

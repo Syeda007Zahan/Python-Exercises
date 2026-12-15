@@ -158,3 +158,96 @@ def generate_lottery_numbers():
 
     # Return the completed list of lottery numbers.
     return lotto_numbers
+
+
+# Exercise 9.8 - Currency Exchanger
+# AI helped me understand the currency conversion formula.
+# I reviewed and tested the code.
+
+# Function to convert money between currencies.
+def convert_money(amount, original_currency, target_currency):
+
+    # Store exchange rates based on 1 euro.
+    exchange_rates = {
+        "euro": 1.0,
+        "dollar": 1.1,
+        "pound": 0.9
+    }
+
+    # Convert the original amount into euros.
+    amount_in_euros = amount / exchange_rates[original_currency]
+
+    # Convert the euro amount into the target currency.
+    converted_amount = amount_in_euros * exchange_rates[target_currency]
+
+    # Return the converted amount.
+    return converted_amount
+
+
+# Function 9: Print folder contents using recursion.
+# AI helped me understand how a recursive function can call itself
+# to explore folders and subfolders.
+# I reviewed and tested the code.
+
+import os
+
+
+def show_folder_contents(folder_path, depth=0):
+
+    # Get the contents of the current folder.
+    items = os.listdir(folder_path)
+
+    # Go through each item in the folder.
+    for item in items:
+
+        # Create dashes according to the folder depth.
+        prefix = "-" * depth
+
+        # Create the full path of the item.
+        item_path = os.path.join(folder_path, item)
+
+        # If the item is a folder, print its name with three dots.
+        if os.path.isdir(item_path):
+            print(prefix + item + "...")
+
+            # Call the function again to explore the subfolder.
+            show_folder_contents(item_path, depth + 1)
+
+        # If the item is a file, print its name.
+        else:
+            print(prefix + item)
+
+            # Exercise 9.10: Advanced Function Techniques
+            # AI helped me understand lambda, filter(), and map().
+            # I reviewed and tested the code.
+
+            import random
+
+            # Create a function to demonstrate lambda, filter(), and map().
+def advanced_function_techniques():
+
+                # Create a lambda that checks whether a number is even.
+                is_even = lambda number: number % 2 == 0
+
+                # Generate a random collection of numbers.
+                numbers = [random.randint(1, 50) for x in range(random.randint(10, 15))]
+
+                # Make sure the collection contains both odd and even numbers.
+                while not any(is_even(number) for number in numbers) or not any(
+                        not is_even(number) for number in numbers):
+                    numbers = [random.randint(1, 50) for x in range(random.randint(10, 15))]
+
+                # Use filter() to create a list containing odd numbers.
+                odd_numbers = list(filter(lambda number: not is_even(number), numbers))
+
+                # Use map() to create a list of Boolean values.
+                even_results = list(map(is_even, numbers))
+
+                # Display the original collection.
+                print("Original numbers:", numbers)
+
+                # Display the filtered odd numbers.
+                print("Odd numbers:", odd_numbers)
+
+                # Display the Boolean results.
+                print("Even results (True = even, False = odd):", even_results)

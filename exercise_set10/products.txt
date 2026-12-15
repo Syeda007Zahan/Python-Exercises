@@ -1,0 +1,10 @@
+Apple,Food,2.50
+Milk,Food,1.80
+Bread,Food,2.20
+Shampoo,Personal Care,4.50
+Toothpaste,Personal Care,3.20
+Notebook,Stationery,2.00
+Pen,Stationery,1.20
+Headphones,Electronics,25.00
+Keyboard,Electronics,35.00
+Mouse,Electronics,15.00

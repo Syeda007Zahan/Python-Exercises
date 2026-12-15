@@ -217,6 +217,9 @@ def show_folder_contents(folder_path, depth=0):
         else:
             print(prefix + item)
 
+
+
+
             # Exercise 9.10: Advanced Function Techniques
             # AI helped me understand lambda, filter(), and map().
             # I reviewed and tested the code.
@@ -251,3 +254,15 @@ def advanced_function_techniques():
 
                 # Display the Boolean results.
                 print("Even results (True = even, False = odd):", even_results)
+
+                # Exercise 9.11: Sorting Complex Data
+                # AI helped me understand how to sort a list of dictionaries.
+                # I reviewed and tested the code.
+
+                # Create a function to sort landmarks by city and landmark name.
+def city_landmark_sort(data):
+                    # Sort the list by city first and landmark name second.
+                    sorted_data = sorted(data, key=lambda item: (item["city"], item["landmark"]))
+
+                    # Return the sorted list.
+                    return sorted_data
